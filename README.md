@@ -2,7 +2,7 @@
 
 ---
 
-## 📄 Paper Replicated
+## Paper Replicated
 **“A lightweight CNN for Diabetic Retinopathy classification from fundus images”**  
 Gayathri S., Varun P. Gopi, P. Palanisamy  
 *Biomedical Signal Processing and Control, 2020*  
@@ -10,7 +10,7 @@ DOI: https://doi.org/10.1016/j.bspc.2020.102115
 
 ---
 
-## 🧠 Overview
+## Overview
 
 This project is a **reproduction and critical evaluation** of the method proposed in the original paper, which combines:
 
@@ -21,7 +21,7 @@ The original paper reports **extremely high performance (~99.8% accuracy)** on m
 
 ---
 
-## 🎯 What This Replication Does Differently
+##  What This Replication Does Differently
 
 This is **not a direct reimplementation** — it is a **controlled replication with realistic constraints**, aimed at testing reproducibility.
 
@@ -41,7 +41,7 @@ This is **not a direct reimplementation** — it is a **controlled replication w
 
 ---
 
-## 📊 Results (IDRiD – Binary Classification)
+## Results (IDRiD – Binary Classification)
 
 | Classifier       | Accuracy (%) |
 |----------------|-------------|
@@ -51,7 +51,7 @@ This is **not a direct reimplementation** — it is a **controlled replication w
 | SVM            | 71.81       |
 | Decision Tree  | 66.08       |
 
-### 📌 Best Model: MLP
+### Best Model: MLP
 
 - DR detection performs well
 - Normal class detection is weaker (class imbalance effect)
@@ -65,7 +65,7 @@ This is **not a direct reimplementation** — it is a **controlled replication w
 
 ---
 
-## ⚠️ Key Finding: Huge Reproducibility Gap
+## Key Finding: Huge Reproducibility Gap
 
 | Study                | Accuracy |
 |---------------------|----------|
@@ -109,7 +109,7 @@ The very high reported accuracy (~99.8%) raises concerns about:
 
 ---
 
-## 🧪 Contribution of This Replication
+## Contribution of This Replication
 
 This project shows that:
 
@@ -124,7 +124,7 @@ This project shows that:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 idrid-cnn-hybrid/
 ├── notebooks/
 │ ├── cnn_2fold_cv.ipynb
@@ -143,7 +143,7 @@ idrid-cnn-hybrid/
 
 ---
 
-## 🚀 Future Work
+## Future Work
 
 To better match the original paper:
 
@@ -155,6 +155,6 @@ To better match the original paper:
 
 ---
 
-## 💬 Final Takeaway
+## Final Takeaway
 
 High reported performance in medical imaging papers should be interpreted carefully unless **fully reproducible pipelines** are available.
